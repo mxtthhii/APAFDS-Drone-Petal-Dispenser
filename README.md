@@ -243,9 +243,9 @@ These are bench results. A flight test with petal release is not part of the doc
 
 ## Demonstration video
 
-[![APAFDS demonstration video](images/photos/transmitter_switch_up_gate_open.jpg)](VIDEO_URL_HERE)
+[![APAFDS demonstration video](images/photos/transmitter_switch_up_gate_open.jpg)]
 
-Watch the demonstration: [VIDEO_URL_HERE](VIDEO_URL_HERE)
+Watch the demonstration: [VIDEO_URL_HERE]([VIDEO_URL_HERE](https://drive.google.com/file/d/18mVeud-22SDxMVjZ5cGxqIF6tUuyjD_w/view?usp=sharing))
 
 The video is hosted externally because of GitHub file-size limits; see [`video/README.md`](video/README.md).
 
