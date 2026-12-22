@@ -16,6 +16,8 @@ drone and never loads the flight controller.
 </p>
 <p align="center"><em>Final output on the X500 V2 test bench: the gate follows the toggle switch on the Skydroid T12.</em></p>
 
+<p align="center"><strong><a href="https://apafds-drone-petal-dispenser.vercel.app/">View the live project website</a></strong></p>
+
 ## Contents
 
 - [Overview](#overview)
@@ -243,12 +245,14 @@ These are bench results. A flight test with petal release is not part of the doc
 
 ## Demonstration video
 
-[![APAFDS demonstration video](images/photos/transmitter_switch_up_gate_open.jpg)]
+[![APAFDS demonstration video](images/photos/transmitter_switch_up_gate_open.jpg)](https://drive.google.com/file/d/18mVeud-22SDxMVjZ5cGxqIF6tUuyjD_w/view?usp=sharing)
 
 Watch the demonstration: https://drive.google.com/file/d/18mVeud-22SDxMVjZ5cGxqIF6tUuyjD_w/view?usp=sharing
 
 
 The video is hosted externally because of GitHub file-size limits; see [`video/README.md`](video/README.md).
+
+The bench video of the gate mechanism also plays on the [project website](https://apafds-drone-petal-dispenser.vercel.app/#demonstration).
 
 ## Project photographs
 
@@ -299,8 +303,11 @@ These are proposed in the report and are **not implemented**.
 │   ├── photos/                          Bench and hardware photographs
 │   ├── renders/                         Blender renders
 │   └── diagrams/                        Architecture and flowchart
-└── video/
-    └── README.md                        How the demonstration video is hosted
+├── video/
+│   └── README.md                        How the demonstration video is hosted
+├── src/                                 Website source (React, TypeScript, Tailwind CSS)
+├── public/                              Website images, video and downloads
+└── WEBSITE_README.md                    How to run and edit the website
 ```
 
 ## Team and guide
